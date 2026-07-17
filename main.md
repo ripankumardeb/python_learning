@@ -2,7 +2,7 @@
 
 Welcome to the comprehensive Python Learning Reference Manual. This document contains a structured, step-by-step walkthrough of Python programming concepts, complete with descriptions of **Why** they are used, **How** they work, and **Interactive Code Examples** based on the repository's `main.py` script.
 
-## Table of Contents
+## Table of Contents 
 
 - [1. PRINTING AND VARIABLES](#1-printing-and-variables)
 - [2. INPUT AND FORMATTING](#2-input-and-formatting)

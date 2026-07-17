@@ -1,0 +1,3 @@
+pandas
+
+# run it use pip install -r requirements.txt
